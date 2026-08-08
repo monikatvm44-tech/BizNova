@@ -510,7 +510,9 @@ nav{
 }
 .work1 img{
     border-radius: 10px;
+    
 }
+
 .work1 h4{
     text-align:center;
     margin-top:10px;
@@ -770,14 +772,15 @@ a{
 .test1{
     display: flex;
     justify-content: center;
+    align-items:stretch;
     gap: 30px;
-    margin-top:0px;
+    width:100%;
 }
 
 .tests,
 .tests1,
 .tests2{
-    width:25%;
+    width:30%;
     background: #e7e8f3;
     padding: 30px;
     border-radius: 15px;
@@ -814,13 +817,14 @@ a{
     display: flex;
     align-items: center;
     gap: 15px;
+    margin-top:20px;
 }
 
 .user img,
 .user1 img,
 .user2 img{
-    width: 70px;
-    height: 70px;
+    width:55px;
+    height:55px;
     border-radius: 50%;
     object-fit: cover;
 }
